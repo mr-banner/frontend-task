@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+:root {
+  --brand-background: #f8f9fc;
+  --brand-card: #ffffff;
+  --brand-primary: #4e73df;
+  --brand-secondary: #858796;
+  --brand-success: #1cc88a;
+  --brand-info: #36b9cc;
+  --brand-warning: #f6c23e;
+  --brand-danger: #e74a3b;
+  --brand-border: #e3e6f0;
+}
